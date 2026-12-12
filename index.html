@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cairo Estates | Luxury Apartments for Sale in Cairo</title>
+  <meta name="description" content="Cairo Estates helps you buy premium apartments in New Cairo, Sheikh Zayed, Zamalek, Maadi and the New Capital.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <nav class="container nav">
+      <a href="index.html" class="logo">Cairo <span>Estates</span></a>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul class="nav__links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="listings.html">Properties</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="btn btn--gold">Book a Viewing</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero__media" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <span class="eyebrow">Premium Real Estate · Cairo</span>
+        <h1>Find your <em>dream home</em> in the heart of Egypt</h1>
+        <p>Hand-picked apartments in New Cairo, Sheikh Zayed, Zamalek and the New Capital, with honest advice, flexible payment plans and a team that speaks your language.</p>
+        <div class="hero__buttons">
+          <a href="listings.html" class="btn btn--gold">View Properties</a>
+          <a href="#" data-wa="Hello Cairo Estates, I'm looking for an apartment. Can you help?" class="btn btn--outline">Chat on WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="hero__stats">
+        <div><strong>350+</strong><span>Homes sold</span></div>
+        <div><strong>12</strong><span>Years of experience</span></div>
+        <div><strong>98%</strong><span>Happy clients</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED PROPERTIES ============ -->
+  <section class="section section--sand featured" id="featured">
+
+    <!-- Quick search: overlaps the bottom of the hero photo.
+         Sends visitors to the listings page with filters pre-selected. -->
+    <div class="container hero-search-wrap">
+      <form class="hero-search" action="listings.html" method="get">
+        <label>Area
+          <select name="area">
+            <option value="all">All areas</option>
+            <option value="new-cairo">New Cairo</option>
+            <option value="sheikh-zayed">Sheikh Zayed</option>
+            <option value="zamalek">Zamalek</option>
+            <option value="maadi">Maadi</option>
+            <option value="october">6th of October</option>
+            <option value="new-capital">New Capital</option>
+          </select>
+        </label>
+        <label>Bedrooms
+          <select name="beds">
+            <option value="all">Any</option>
+            <option value="1">1+</option>
+            <option value="2">2+</option>
+            <option value="3">3+</option>
+            <option value="4">4+</option>
+          </select>
+        </label>
+        <label>Budget
+          <select name="price">
+            <option value="0">Any price</option>
+            <option value="5000000">Up to EGP 5M</option>
+            <option value="8000000">Up to EGP 8M</option>
+            <option value="12000000">Up to EGP 12M</option>
+            <option value="20000000">Up to EGP 20M</option>
+          </select>
+        </label>
+        <button type="submit" class="btn btn--gold">Search</button>
+      </form>
+    </div>
+
+    <div class="container">
+      <div class="section-head section-head--split" data-reveal>
+        <div>
+          <span class="eyebrow">Featured Listings</span>
+          <h2>Handpicked apartments for you</h2>
+          <p>A selection of our most popular homes this month, ready for viewing.</p>
+        </div>
+        <a href="listings.html" class="btn btn--dark">See All Properties</a>
+      </div>
+
+      <div class="grid featured__grid">
+        <!-- Card 1 (large "lead" card) -->
+        <!-- data-price and data-size are used to show the price per m² automatically -->
+        <article class="card card--lead" data-reveal data-price="14200000" data-size="210">
+          <div class="card__image">
+            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=75" alt="Elegant apartment in Zamalek" loading="lazy">
+            <span class="card__tag">Nile View</span>
+          </div>
+          <div class="card__body">
+            <span class="card__kicker">Featured Property</span>
+            <div class="card__price">EGP 14,200,000</div>
+            <p class="card__ppm"></p>
+            <h3 class="card__title">Classic Apartment near the Nile</h3>
+            <p class="card__location">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              Zamalek, Cairo
+            </p>
+            <div class="card__features">
+              <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18V8m0 6h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="2"/></svg> 3 Beds</span>
+              <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-3zM6 12V5a2 2 0 0 1 4 0"/></svg> 3 Baths</span>
+              <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg> 210 m²</span>
+            </div>
+            <a href="#" class="card__cta" data-wa="Hello, I'm interested in the 3-bed apartment in Zamalek (EGP 14,200,000).">Ask on WhatsApp</a>
+            <a href="listings.html?area=zamalek" class="card__more">More apartments in Zamalek</a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card" data-reveal data-price="8500000" data-size="180">
+          <div class="card__image">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=75" alt="Bright living room in a New Cairo apartment" loading="lazy">
+            <span class="card__tag">New</span>
+          </div>
+          <div class="card__body">
+            <div class="card__price">EGP 8,500,000</div>
+            <p class="card__ppm"></p>
+            <h3 class="card__title">Modern Apartment with Garden View</h3>
+            <p class="card__location">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              Fifth Settlement, New Cairo
+            </p>
+            <div class="card__features">
+              <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18V8m0 6h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="2"/></svg> 3 Beds</span>
+              <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-3zM6 12V5a2 2 0 0 1 4 0"/></svg> 2 Baths</span>
+              <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg> 180 m²</span>
+            </div>
+            <a href="#" class="card__cta" data-wa="Hello, I'm interested in the 3-bed apartment in Fifth Settlement, New Cairo (EGP 8,500,000).">Ask on WhatsApp</a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card" data-reveal data-price="6750000" data-size="145">
+          <div class="card__image">
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=75" alt="Apartment in Sheikh Zayed" loading="lazy">
+            <span class="card__tag">Installments</span>
+          </div>
+          <div class="card__body">
+            <div class="card__price">EGP 6,750,000</div>
+            <p class="card__ppm"></p>
+            <h3 class="card__title">Family Apartment in a Gated Compound</h3>
+            <p class="card__location">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              Sheikh Zayed, Giza
+            </p>
+            <div class="card__features">
+              <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18V8m0 6h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="2"/></svg> 2 Beds</span>
+              <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-3zM6 12V5a2 2 0 0 1 4 0"/></svg> 2 Baths</span>
+              <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg> 145 m²</span>
+            </div>
+            <a href="#" class="card__cta" data-wa="Hello, I'm interested in the 2-bed apartment in Sheikh Zayed (EGP 6,750,000).">Ask on WhatsApp</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY CHOOSE US ============ -->
+  <section class="section why">
+    <div class="container why__inner">
+      <!-- Photo with experience badge -->
+      <div class="why__media" data-reveal>
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=75" alt="Bright, elegant apartment living room" loading="lazy">
+        <div class="why__badge"><strong>12</strong><span>Years helping buyers across Cairo</span></div>
+      </div>
+
+      <div class="why__content">
+      <div class="section-head section-head--left" data-reveal>
+        <span class="eyebrow">Why Cairo Estates</span>
+        <h2>Buying a home should feel simple</h2>
+        <p>We guide you from the first viewing to the final contract, so you can buy with confidence.</p>
+      </div>
+      <div class="features features--list" data-reveal>
+        <div class="feature">
+          <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3>Verified Properties</h3>
+          <p>Every apartment is checked for legal papers and registration before we list it.</p>
+        </div>
+        <div class="feature">
+          <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg></div>
+          <h3>Flexible Payment Plans</h3>
+          <p>Installment options of up to 8 years with trusted developers across Cairo.</p>
+        </div>
+        <div class="feature">
+          <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div>
+          <h3>Personal Advisor</h3>
+          <p>One dedicated advisor who knows the market and answers you quickly on WhatsApp.</p>
+        </div>
+        <div class="feature">
+          <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1M14 9h1M9 13h1M14 13h1M9 17h1M14 17h1"/></svg></div>
+          <h3>Prime Locations</h3>
+          <p>Homes in Cairo's most sought-after neighbourhoods and new compounds.</p>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AREAS ============ -->
+  <section class="section section--sand">
+    <div class="container">
+      <div class="section-head section-head--split" data-reveal>
+        <div>
+          <span class="eyebrow">Explore Areas</span>
+          <h2>Popular neighbourhoods</h2>
+          <p>Each area opens our listings already filtered for you.</p>
+        </div>
+        <a href="listings.html" class="btn btn--ghost">All Areas</a>
+      </div>
+      <!--
+        Area tiles: each link opens listings.html with that area's filter set.
+        Keep the counts and "from" prices in line with listings.html.
+      -->
+      <div class="areas areas--bento" data-reveal>
+        <a href="listings.html?area=new-cairo" class="area area--large" style="background-image:url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=70')">
+          <div><span>2 apartments · from EGP 8.5M</span><h3>New Cairo</h3><em class="area__link">View apartments</em></div>
+        </a>
+        <a href="listings.html?area=sheikh-zayed" class="area area--wide" style="background-image:url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=70')">
+          <div><span>2 apartments · from EGP 3.6M</span><h3>Sheikh Zayed</h3><em class="area__link">View apartments</em></div>
+        </a>
+        <a href="listings.html?area=zamalek" class="area" style="background-image:url('https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=600&q=70')">
+          <div><span>1 apartment · EGP 14.2M</span><h3>Zamalek</h3><em class="area__link">View apartment</em></div>
+        </a>
+        <a href="listings.html?area=new-capital" class="area" style="background-image:url('https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=600&q=70')">
+          <div><span>1 apartment · EGP 4.3M</span><h3>New Capital</h3><em class="area__link">View apartment</em></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CALL TO ACTION ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-band" data-reveal>
+        <div>
+          <h2>Ready to find your new home?</h2>
+          <p>Tell us what you need and we'll send you matching apartments today.</p>
+        </div>
+        <div class="cta-band__actions">
+          <a href="#" class="btn btn--outline" data-wa="Hello Cairo Estates, I'm ready to find my new home. Can you send me matching apartments?">Chat on WhatsApp</a>
+          <a href="contact.html" class="btn btn--gold">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="logo">Cairo <span>Estates</span></a>
+          <p>Premium apartments for sale across Cairo and Giza. Honest advice, verified properties, and flexible payment plans.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="listings.html">Properties</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Areas</h4>
+          <ul>
+            <li>New Cairo</li>
+            <li>Sheikh Zayed</li>
+            <li>Zamalek</li>
+            <li>New Capital</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>90th Street, Fifth Settlement, New Cairo</li>
+            <li><a href="tel:+201000000000">+20 100 000 0000</a></li>
+            <li><a href="mailto:info@cairoestates.example">info@cairoestates.example</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <!-- Demo notice: Cairo Estates is a fictional brand used to showcase this website design -->
+        <p class="footer__disclaimer"><span class="demo-badge">Demo Website</span> Cairo Estates is a fictional brand created to showcase this website design. All properties, prices, contact details, statistics and other business information are illustrative only and do not represent a real company or real listings. Photos are stock images used for illustration.</p>
+        © <span class="year">2026</span> Cairo Estates. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ FLOATING WHATSAPP BUTTON ============ -->
+  <a href="#" class="whatsapp-float" aria-label="Chat with us on WhatsApp" data-wa="Hello Cairo Estates, I'd like more information about your apartments.">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
